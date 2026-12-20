@@ -1,6 +1,6 @@
 import os
 
-LINE = "Fifth snooze? Bold. Final warning: I'm texting your boss, your blanket, and the cold floor. One of them will get you up."
+LINE = "Fifth snooze? Bold. Final warning: I'm texting your boss, your blanket and the cold floor. One of them will get you up. Probably the floor."
 
 MAX_CHARS = 139
 
